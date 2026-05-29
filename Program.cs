@@ -1,10 +1,15 @@
-namespace WebApplicationrazor
+using Microsoft.EntityFrameworkCore;
+
+namespace azcsaWebAppRazor
 {
     public class Program
     {
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+            var connectionString = builder.Configuration.GetConnectionString("AzureSqlConnection");
+            builder.Services.AddDbContext<Pages.Data.AppDbContext>(options =>
+                options.UseSqlServer(connectionString));
 
             // Add services to the container.
             builder.Services.AddRazorPages();

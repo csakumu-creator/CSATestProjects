@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
-namespace WebApplicationrazor.Pages
+namespace azcsaWebAppRazor.Pages
 {
     public class PrivacyModel : PageModel
     {
